@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+:root{
+    
+    --Gris-oscuro: #303030;
+    --Naranja-vibrante: #ff6309;
+    --Blanco: #ffffff;
+    --Gris-claro: #e0e0e0;
+} 
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+h1 {
+
+    font-family: "Oswald", sans-serif;
+
+}
+
+p { 
+
+    font-family: "Montserrat", sans-serif;
+
+}
+
