@@ -53,3 +53,22 @@ header {
 
 }
 
+.hero {
+
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 50px 50px;
+
+}
+
+.hero-content {
+
+    max-width: 500px;
+}
+
