@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
+/*Guarda los colores y se usan con var*/
+
 :root{
     
     --Gris-oscuro: #303030;
@@ -12,20 +14,24 @@
 
     margin: 0;
     padding: 0;
+
+    /*hace que quede del maximo de la pantalla, metiendo el padding y el contenido dentro de la caja*/
     box-sizing: border-box;
 
 }
 
 h1 {
 
-    font-family: "Oswald", sans-serif;
-    font-size: 9vh;
-    font-weight: 300;
+    font-family: "Montserrat", sans-serif;
+    font-size: 6vh;
+
+    /*Hace de negrilla, -400 es delgada, 400 es normal, +400 es negrilla*/
+    font-weight: 400;
     color: var(--Blanco);
-    letter-spacing: 0.5vh;
+
 }
 
-p { 
+p {
 
     font-family: "Montserrat", sans-serif;
     color: var(--Blanco);
@@ -41,19 +47,20 @@ header {
     background-color: var(--Gris-oscuro);
     padding: 15px 40px;
 
-
 }
 
 .logo{
 
-    height: 45px;
+    height: 60px;
+
+    /* No lo tengo claro*/
     display: block;
     
 }
 
 .lupa {
 
-    height: 20px;
+    height: 40px;
 
 }
 
@@ -61,8 +68,10 @@ header {
 
     background-image: url(../assets/images/background.png);
     background-size: cover;
+
+    /*Que la imagen quede centrada en el cover, asi misma se usa top o bottom*/
     background-position: center;
-    height: 620px;
+    height: 1000px;
 
     display: flex;
     flex-direction: column;
@@ -71,10 +80,21 @@ header {
 
 }
 
+.hero h1 {
+
+    font-size: 12vh;
+}
+
 .hero-content {
 
-    max-width: 500px;
+    max-width: 60vh;
     
+}
+
+.hero-content p {
+
+     margin-bottom: 30px;
+     font-size: 3vh;
 }
 
 .hero-content a{
@@ -82,13 +102,66 @@ header {
     background-color: var(--Naranja-vibrante);
     color: #ffffff;
     font-family: "Oswald", sans-serif;
-    padding: 10px 50px;
+    padding: 20px 100px;
     text-decoration: none;
+    font-size: 3vh;
+
+    /* No estoy segura */
     display: inline-block;
    
 }
-.hero-content p {
 
-     margin-bottom: 30px;
+.dance-tour {
+
+    background-color: var(--Naranja-vibrante);
+    color: var(--Blanco);
+    padding: 60px 20px;
+
 }
+
+.dance-tour h2 {
+
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+}
+
+.dance-tour p {
+
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.dance-tour img {
+
+    display: block;
+}
+
+.cards-container {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+    
+}
+
+.tour-card {
+
+    width: 21vw;
+    
+}
+
+.card-info {
+
+    background-color: var(--Gris-oscuro);
+    padding: 5px;
+    text-align: center;
+    width: 25vw;
+
+}
+
+
+
 
