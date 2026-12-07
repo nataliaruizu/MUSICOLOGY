@@ -162,6 +162,29 @@ header {
 
 }
 
+.pricing {
+
+    background-color: var(--Gris-oscuro);
+    color: var(--Blanco);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.pricing p {
+
+
+}
+
+.pricing-card {
+
+
+    background-color: #ff6309;
+
+    
+}
+
 
 
 
