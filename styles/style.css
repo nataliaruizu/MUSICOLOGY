@@ -38,6 +38,11 @@ p {
     font-size: 1.5vh;
 }
 
+body a :hover{
+
+    
+}
+
 header {
 
     display: flex;
@@ -212,6 +217,20 @@ header {
     display: flex;
     margin: 20px;
    
+}
+
+footer {
+
+    background-color: var(--Naranja-vibrante);
+    color: var(--Blanco);
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+
+    
 }
 
 
