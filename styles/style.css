@@ -168,21 +168,50 @@ header {
     color: var(--Blanco);
     padding: 10px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    text-align: center;
+    
 
 }
 
-.pricing p {
+.cards {
 
-
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    
+    
 }
 
-.pricing-card {
-
+.pricing-card1, .pricing-card2, .pricing-card3 {
 
     background-color: #ff6309;
+    text-align: center;
+    border-radius: 6px;
+    padding: 30px 0 30px 0;
 
-    
+}
+
+.pricing-card1 a, .pricing-card2 a, .pricing-card3 a{
+
+    background-color: var(--Gris-oscuro);
+    color: var(--Blanco);
+    text-decoration: none;
+    width: 100%;
+    text-align: center;
+    padding: 5px 20px;
+    border-radius: 4px;
+   
+}
+
+.pricing-card1 p, .pricing-card2 p, .pricing-card3 p{
+
+    display: flex;
+    margin: 20px;
+   
 }
 
 
