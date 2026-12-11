@@ -28,6 +28,25 @@ h1 {
     /*Hace de negrilla, -400 es delgada, 400 es normal, +400 es negrilla*/
     font-weight: 400;
     color: var(--Blanco);
+    
+}
+
+h2 {
+
+    font-family: "Oswald", sans-serif;
+    font-size: 5vh;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+h3 {
+
+    font-family: "Oswald", sans-serif;
+    font-size: 5vh;
+    margin-bottom: 10px;
+    font-weight: 400;
+    padding-top: 20px;
+    text-transform: uppercase;
 
 }
 
@@ -35,11 +54,7 @@ p {
 
     font-family: "Montserrat", sans-serif;
     color: var(--Blanco);
-    font-size: 1.5vh;
-}
-
-body a :hover{
-
+    font-size: 2vh;
     
 }
 
@@ -76,7 +91,8 @@ header {
 
     /*Que la imagen quede centrada en el cover, asi misma se usa top o bottom*/
     background-position: center;
-    height: 1000px;
+    height: 630px;
+    width: 100%;
 
     display: flex;
     flex-direction: column;
@@ -85,10 +101,23 @@ header {
 
 }
 
+.hero a {
+
+    border-radius: 4px;
+}
+
+.hero a:hover  {
+
+    background-color: rgba(255, 99, 9, 0.6);
+    cursor: pointer;
+}
+
 .hero h1 {
 
     font-size: 12vh;
 }
+
+
 
 .hero-content {
 
@@ -113,8 +142,16 @@ header {
 
     /* No estoy segura */
     display: inline-block;
+
+}
+
+.hero-content a:hover {
+
+    background-color: rgba(255, 99, 9, 0.6);
+    cursor: pointer;
    
 }
+
 
 .dance-tour {
 
@@ -128,6 +165,7 @@ header {
 
     font-family: "Oswald", sans-serif;
     text-align: center;
+    text-transform: uppercase;
 }
 
 .dance-tour p {
@@ -135,6 +173,7 @@ header {
     max-width: 600px;
     margin: 0 auto;
     text-align: center;
+    padding-bottom: 40px;
 }
 
 .dance-tour img {
@@ -147,9 +186,13 @@ header {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 30px;
-    margin-top: 10px;
+    gap: 60px;
     
+}
+
+.cards-container p {
+
+    padding: 20px;
 }
 
 .tour-card {
@@ -210,6 +253,12 @@ header {
     padding: 5px 20px;
     border-radius: 4px;
    
+}
+
+.pricing-card1 a:hover, .pricing-card2 a:hover, .pricing-card3 a:hover {
+
+    background-color: rgba(255, 99, 9, 0.6);
+    cursor: pointer;
 }
 
 .pricing-card1 p, .pricing-card2 p, .pricing-card3 p{
